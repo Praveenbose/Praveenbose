@@ -1,4 +1,4 @@
-![Praveen Chandrabose — isometric cloud, code and operations banner](./profile-3d.svg)
+![Developer terminal and visual technology toolkit](./developer-dashboard.svg)
 
 <div align="center">
 
@@ -45,26 +45,3 @@ I'm a Dublin-based technology professional with an MBA in Cloud Computing from D
 | --- | --- |
 | [Nap OS Android](https://github.com/Praveenbose/Nap-OS-Android) | Mobile application setup with Expo, React Native, TypeScript and Supabase; forked project |
 | [Cloud Technology Assignment](https://github.com/Praveenbose/Cloud-Technology-Assignment) | Academic cloud strategy and sample deployment |
-| [Cloud Adoption Case Study](https://github.com/Praveenbose/Cloud-application) | Strategic evaluation of cloud adoption for Ryanair |
-| [MBA Final Thesis](https://github.com/Praveenbose/MBA-Final-Thesis) | Research on SEO, PPC, consumer trust and purchase intent using 70 survey responses |
-| [Python Calculator](https://github.com/Praveenbose/Python-Calculator) | Python programming practice |
-| [Certifications](https://github.com/Praveenbose/Certifications) | Professional learning and development |
-
-## 🎓 Education
-
-- **MBA — Cloud Computing**, Dublin Business School, Ireland
-- **Bachelor of Computer Applications**, Bishop Heber College, India
-
-## 📊 GitHub activity
-
-[Explore my repositories and contribution history](https://github.com/Praveenbose)
-
----
-
-<div align="center">
-
-**Build. Learn. Improve. Repeat.**
-
-Let's connect on [LinkedIn](https://www.linkedin.com/in/praveenchandrabose/).
-
-</div>
