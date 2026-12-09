@@ -1,3 +1,5 @@
+![Praveen Chandrabose — isometric cloud, code and operations banner](./profile-3d.svg)
+
 <div align="center">
 
 # Praveen Chandrabose
@@ -36,6 +38,8 @@ I'm a Dublin-based technology professional with an MBA in Cloud Computing from D
 | Operations | Troubleshooting, documentation, risk assessment, QA |
 
 ## 🚀 Featured projects
+
+> Start here: cloud strategy, mobile development and practical Python — a portfolio connecting technical learning with business outcomes.
 
 | Project | Focus |
 | --- | --- |
